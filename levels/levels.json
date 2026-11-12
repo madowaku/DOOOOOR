@@ -1,0 +1,552 @@
+{"levels": [
+  {
+    "id": "01",
+    "name_ja": "はじめての扉",
+    "name_en": "First Door",
+    "hint_ja": "藍の絵付けの面へ歩くと、扉を押せる。",
+    "hint_en": "Walk into the painted blue face to push a door.",
+    "chapter": 1,
+    "map": [
+      "+-+-+-+-+",
+      "|S      |",
+      "+-+-+ + +",
+      "|#|#|  E|",
+      "+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[2,1],"arm":"N","len":1,"face":"W","note":4}
+    ],
+    "par": 4,
+    "solution": "EEES"
+  },
+  {
+    "id": "02",
+    "name_ja": "白い面",
+    "name_en": "The Plain Face",
+    "hint_ja": "白い無地の面は、押しても動かない。",
+    "hint_en": "The plain white face will not budge.",
+    "chapter": 1,
+    "map": [
+      "+-+-+-+-+",
+      "|S      |",
+      "+ + + + +",
+      "|   |  E|",
+      "+ + + + +",
+      "|       |",
+      "+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[2,1],"arm":"N","len":1,"face":"E","note":4},
+      {"h":[2,2],"arm":"S","len":1,"face":"W","note":5}
+    ],
+    "par": 6,
+    "solution": "ESSEEN"
+  },
+  {
+    "id": "03",
+    "name_ja": "ふさぐ扉",
+    "name_en": "A Door in the Way",
+    "hint_ja": "回った扉は、別の道をふさぐ。",
+    "hint_en": "A door that swings open closes another way.",
+    "chapter": 1,
+    "map": [
+      "+-+-+-+-+",
+      "|S      |",
+      "+-+ + +-+",
+      "|E      |",
+      "+-+ + + +",
+      "|       |",
+      "+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[2,1],"arm":"N","len":1,"face":"W","note":4},
+      {"h":[1,1],"arm":"N","len":1,"face":"W","note":5}
+    ],
+    "par": 7,
+    "solution": "EESSWNW"
+  },
+  {
+    "id": "04",
+    "name_ja": "回り道",
+    "name_en": "Roundabout",
+    "hint_ja": "行き止まりになったら「もどす」。何手でも戻れる。",
+    "hint_en": "Stuck? Undo as many steps as you like.",
+    "chapter": 1,
+    "map": [
+      "+-+-+-+-+",
+      "|       |",
+      "+-+ + + +",
+      "|       |",
+      "+ +-+-+ +",
+      "|     | |",
+      "+ + + + +",
+      "| |S|E  |",
+      "+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[1,1],"arm":"S","len":1,"face":"W","note":4},
+      {"h":[2,3],"arm":"W","len":1,"face":"S","note":5},
+      {"h":[3,3],"arm":"E","len":1,"face":"N","note":7}
+    ],
+    "par": 9,
+    "solution": "NWNEEESSW"
+  },
+  {
+    "id": "05",
+    "name_ja": "千鳥足",
+    "name_en": "Zigzag",
+    "hint_ja": "",
+    "hint_en": "",
+    "chapter": 1,
+    "map": [
+      "+-+-+-+-+-+",
+      "|E  |S|   |",
+      "+-+ + +-+ +",
+      "|         |",
+      "+ + +-+ + +",
+      "|         |",
+      "+ + + +-+ +",
+      "|   |   | |",
+      "+-+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[2,1],"arm":"E","len":1,"face":"N","note":4},
+      {"h":[2,3],"arm":"N","len":1,"face":"E","note":5},
+      {"h":[3,2],"arm":"N","len":1,"face":"W","note":7},
+      {"h":[4,1],"arm":"S","len":1,"face":"W","note":3}
+    ],
+    "par": 10,
+    "solution": "SEESWWWNNW"
+  },
+  {
+    "id": "06",
+    "name_ja": "両面の扉",
+    "name_en": "Two Faces",
+    "hint_ja": "両面が藍の扉は、どちらからでも押せる。",
+    "hint_en": "Blue on both faces: push it from either side.",
+    "chapter": 2,
+    "map": [
+      "+-+-+-+-+",
+      "|   |   |",
+      "+ + + +-+",
+      "|E      |",
+      "+ +-+ + +",
+      "| |S    |",
+      "+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[3,1],"arm":"S","len":1,"face":"both","note":4},
+      {"h":[2,2],"arm":"S","len":1,"face":"both","note":5}
+    ],
+    "par": 6,
+    "solution": "EENWWW"
+  },
+  {
+    "id": "07",
+    "name_ja": "押し戻す",
+    "name_en": "Push It Back",
+    "hint_ja": "押す側で、回る向きが決まる。",
+    "hint_en": "The side you push from decides which way it swings.",
+    "chapter": 2,
+    "map": [
+      "+-+-+-+-+",
+      "|     |E|",
+      "+ + + + +",
+      "|       |",
+      "+ + + +-+",
+      "| |    S|",
+      "+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[3,2],"arm":"S","len":1,"face":"both","note":4},
+      {"h":[2,2],"arm":"S","len":1,"face":"both","note":5}
+    ],
+    "par": 8,
+    "solution": "WWNNESEN"
+  },
+  {
+    "id": "08",
+    "name_ja": "風見",
+    "name_en": "Weathervane",
+    "hint_ja": "",
+    "hint_en": "",
+    "chapter": 2,
+    "map": [
+      "+-+-+-+-+-+",
+      "|         |",
+      "+ + + + +-+",
+      "|         |",
+      "+-+-+ + + +",
+      "|E  |     |",
+      "+ + +-+ + +",
+      "|       |S|",
+      "+ + +-+-+-+",
+      "| |       |",
+      "+-+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[1,3],"arm":"S","len":1,"face":"both","note":4},
+      {"h":[4,3],"arm":"E","len":1,"face":"both","note":5},
+      {"h":[2,3],"arm":"S","len":1,"face":"both","note":7},
+      {"h":[4,1],"arm":"S","len":1,"face":"both","note":3}
+    ],
+    "par": 9,
+    "solution": "NNWSSWWWN"
+  },
+  {
+    "id": "09",
+    "name_ja": "唐草",
+    "name_en": "Arabesque",
+    "hint_ja": "",
+    "hint_en": "",
+    "chapter": 2,
+    "map": [
+      "+-+-+-+-+-+",
+      "| |       |",
+      "+ + +-+ + +",
+      "|E    |   |",
+      "+-+ +-+ + +",
+      "|S    |   |",
+      "+-+-+ + + +",
+      "|       | |",
+      "+ + + + + +",
+      "|       | |",
+      "+-+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[3,3],"arm":"W","len":1,"face":"both","note":4},
+      {"h":[1,2],"arm":"S","len":1,"face":"both","note":5},
+      {"h":[4,3],"arm":"W","len":1,"face":"both","note":7},
+      {"h":[2,1],"arm":"N","len":1,"face":"both","note":3}
+    ],
+    "par": 13,
+    "solution": "EESSENNNNWWSW"
+  },
+  {
+    "id": "10",
+    "name_ja": "市松",
+    "name_en": "Checkerwork",
+    "hint_ja": "",
+    "hint_en": "",
+    "chapter": 2,
+    "map": [
+      "+-+-+-+-+-+",
+      "|   |     |",
+      "+ +-+ + +-+",
+      "|   |     |",
+      "+ + + +-+ +",
+      "|   |     |",
+      "+ + + + +-+",
+      "|E|   |  S|",
+      "+ + +-+ + +",
+      "|   |     |",
+      "+-+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[4,1],"arm":"S","len":1,"face":"both","note":4},
+      {"h":[1,3],"arm":"E","len":1,"face":"S","note":5},
+      {"h":[2,4],"arm":"N","len":1,"face":"both","note":7},
+      {"h":[3,3],"arm":"E","len":1,"face":"both","note":3},
+      {"h":[1,1],"arm":"S","len":1,"face":"E","note":6}
+    ],
+    "par": 14,
+    "solution": "WNENWWSSWNNWSS"
+  },
+  {
+    "id": "11",
+    "name_ja": "長い扉",
+    "name_en": "The Long Door",
+    "hint_ja": "長い扉は大きく回る。通り道に何かあると回らない。",
+    "hint_en": "A long door sweeps wide. Anything in its path stops it.",
+    "chapter": 3,
+    "map": [
+      "+-+-+-+-+",
+      "|  E|S| |",
+      "+-+ + + +",
+      "| |     |",
+      "+ + + + +",
+      "|       |",
+      "+ + + + +",
+      "|       |",
+      "+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[1,2],"arm":"E","len":2,"face":"both","note":0},
+      {"h":[2,1],"arm":"E","len":1,"face":"both","note":4}
+    ],
+    "par": 5,
+    "solution": "SSWNN"
+  },
+  {
+    "id": "12",
+    "name_ja": "大回り",
+    "name_en": "Wide Swing",
+    "hint_ja": "",
+    "hint_en": "",
+    "chapter": 3,
+    "map": [
+      "+-+-+-+-+",
+      "|       |",
+      "+ + + + +",
+      "|       |",
+      "+ + + +-+",
+      "|      E|",
+      "+-+ + +-+",
+      "|      S|",
+      "+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[1,3],"arm":"E","len":2,"face":"both","note":0},
+      {"h":[3,3],"arm":"N","len":2,"face":"both","note":1}
+    ],
+    "par": 9,
+    "solution": "WNNNESWSE"
+  },
+  {
+    "id": "13",
+    "name_ja": "青海波",
+    "name_en": "Waves",
+    "hint_ja": "",
+    "hint_en": "",
+    "chapter": 3,
+    "map": [
+      "+-+-+-+-+-+",
+      "|S|       |",
+      "+ + +-+ + +",
+      "|   |E    |",
+      "+ + +-+ + +",
+      "|   |     |",
+      "+ + + + + +",
+      "|   |     |",
+      "+ + + + + +",
+      "|   | | | |",
+      "+-+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[3,1],"arm":"E","len":2,"face":"both","note":0},
+      {"h":[3,3],"arm":"E","len":1,"face":"both","note":4},
+      {"h":[1,1],"arm":"W","len":1,"face":"both","note":5},
+      {"h":[4,4],"arm":"N","len":1,"face":"E","note":7}
+    ],
+    "par": 17,
+    "solution": "SSENNEEESSSWWNENW"
+  },
+  {
+    "id": "14",
+    "name_ja": "麻の葉",
+    "name_en": "Hemp Leaf",
+    "hint_ja": "",
+    "hint_en": "",
+    "chapter": 3,
+    "map": [
+      "+-+-+-+-+-+",
+      "|  E      |",
+      "+ + + + + +",
+      "|         |",
+      "+-+-+ + + +",
+      "|         |",
+      "+ + + + +-+",
+      "|S|       |",
+      "+ + + + + +",
+      "| |       |",
+      "+-+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[4,1],"arm":"E","len":1,"face":"both","note":4},
+      {"h":[1,3],"arm":"N","len":1,"face":"both","note":5},
+      {"h":[2,2],"arm":"S","len":2,"face":"both","note":0},
+      {"h":[4,2],"arm":"S","len":1,"face":"both","note":7}
+    ],
+    "par": 10,
+    "solution": "NEEEENNWWW"
+  },
+  {
+    "id": "15",
+    "name_ja": "七宝",
+    "name_en": "Seven Treasures",
+    "hint_ja": "",
+    "hint_en": "",
+    "chapter": 3,
+    "map": [
+      "+-+-+-+-+-+",
+      "|S  |     |",
+      "+ + + + + +",
+      "|         |",
+      "+-+ + + + +",
+      "|E        |",
+      "+-+ + + + +",
+      "|         |",
+      "+ + + + + +",
+      "|   |     |",
+      "+-+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[3,1],"arm":"W","len":1,"face":"N","note":4},
+      {"h":[2,1],"arm":"W","len":1,"face":"both","note":5},
+      {"h":[1,3],"arm":"N","len":2,"face":"W","note":0},
+      {"h":[2,4],"arm":"N","len":2,"face":"both","note":1}
+    ],
+    "par": 20,
+    "solution": "ESSEENNWSSWNEWNWSESW"
+  },
+  {
+    "id": "16",
+    "name_ja": "網目",
+    "name_en": "Net",
+    "hint_ja": "",
+    "hint_en": "",
+    "chapter": 4,
+    "map": [
+      "+-+-+-+-+-+",
+      "|        S|",
+      "+ + +-+ + +",
+      "|       | |",
+      "+ + +-+ +-+",
+      "|   |     |",
+      "+ + + + + +",
+      "|   |  E  |",
+      "+ + + + + +",
+      "|   |     |",
+      "+-+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[2,1],"arm":"N","len":1,"face":"E","note":4},
+      {"h":[4,1],"arm":"N","len":1,"face":"E","note":5},
+      {"h":[1,2],"arm":"W","len":1,"face":"N","note":7},
+      {"h":[1,1],"arm":"W","len":1,"face":"N","note":3},
+      {"h":[3,2],"arm":"N","len":1,"face":"W","note":6}
+    ],
+    "par": 14,
+    "solution": "WWWWSSSENNEESS"
+  },
+  {
+    "id": "17",
+    "name_ja": "蛸唐草",
+    "name_en": "Octopus Vine",
+    "hint_ja": "",
+    "hint_en": "",
+    "chapter": 4,
+    "map": [
+      "+-+-+-+-+-+-+",
+      "| |         |",
+      "+ + + + + + +",
+      "|    E      |",
+      "+ +-+ + + + +",
+      "|           |",
+      "+-+ +-+ + + +",
+      "|     |     |",
+      "+ + +-+-+-+-+",
+      "|           |",
+      "+ + +-+ + + +",
+      "|   |S      |",
+      "+-+-+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[2,2],"arm":"N","len":1,"face":"both","note":4},
+      {"h":[3,5],"arm":"S","len":1,"face":"W","note":5},
+      {"h":[2,3],"arm":"W","len":1,"face":"S","note":7},
+      {"h":[2,4],"arm":"S","len":1,"face":"both","note":3},
+      {"h":[1,1],"arm":"S","len":1,"face":"W","note":6},
+      {"h":[4,5],"arm":"S","len":1,"face":"both","note":8}
+    ],
+    "par": 14,
+    "solution": "EEENWWWWNNWNEE"
+  },
+  {
+    "id": "18",
+    "name_ja": "祥瑞",
+    "name_en": "Shonzui",
+    "hint_ja": "",
+    "hint_en": "",
+    "chapter": 4,
+    "map": [
+      "+-+-+-+-+-+-+",
+      "| | |   |   |",
+      "+ + + + + + +",
+      "| |S|   |E  |",
+      "+ + + + + +-+",
+      "|           |",
+      "+ +-+ + + + +",
+      "|           |",
+      "+-+ +-+ + + +",
+      "|           |",
+      "+-+-+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[3,2],"arm":"E","len":2,"face":"both","note":0},
+      {"h":[3,4],"arm":"N","len":2,"face":"both","note":1},
+      {"h":[2,2],"arm":"W","len":1,"face":"both","note":4},
+      {"h":[1,4],"arm":"N","len":1,"face":"both","note":5},
+      {"h":[5,3],"arm":"W","len":2,"face":"both","note":2}
+    ],
+    "par": 27,
+    "solution": "SWSESEEEENNWSSWWWNEEWNNESEN"
+  },
+  {
+    "id": "19",
+    "name_ja": "古染付",
+    "name_en": "Old Blue-and-White",
+    "hint_ja": "",
+    "hint_en": "",
+    "chapter": 4,
+    "map": [
+      "+-+-+-+-+-+-+",
+      "|   |E      |",
+      "+ + +-+ + + +",
+      "|           |",
+      "+ + +-+-+ +-+",
+      "|     |   | |",
+      "+ +-+ + +-+ +",
+      "| |       |S|",
+      "+ + + +-+ + +",
+      "| |     |   |",
+      "+ + + + + + +",
+      "| |       | |",
+      "+-+-+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[4,2],"arm":"N","len":1,"face":"both","note":4},
+      {"h":[2,2],"arm":"S","len":1,"face":"E","note":5},
+      {"h":[4,3],"arm":"S","len":1,"face":"E","note":7},
+      {"h":[3,4],"arm":"N","len":1,"face":"both","note":3},
+      {"h":[1,2],"arm":"S","len":1,"face":"both","note":6},
+      {"h":[5,5],"arm":"N","len":1,"face":"both","note":8},
+      {"h":[3,1],"arm":"S","len":1,"face":"W","note":9}
+    ],
+    "par": 18,
+    "solution": "SWNWWNWWNNESEEENWW"
+  },
+  {
+    "id": "20",
+    "name_ja": "波千鳥",
+    "name_en": "Plovers over Waves",
+    "hint_ja": "",
+    "hint_en": "",
+    "chapter": 4,
+    "map": [
+      "+-+-+-+-+-+-+",
+      "|E          |",
+      "+-+ + + + + +",
+      "|           |",
+      "+ + + + +-+-+",
+      "|       |   |",
+      "+ +-+ + + + +",
+      "|   |   |   |",
+      "+ + + +-+ + +",
+      "|     |S    |",
+      "+-+ + + + + +",
+      "|           |",
+      "+-+-+-+-+-+-+"
+    ],
+    "doors": [
+      {"h":[2,2],"arm":"N","len":2,"face":"W","note":0},
+      {"h":[1,3],"arm":"W","len":1,"face":"both","note":4},
+      {"h":[2,5],"arm":"W","len":1,"face":"both","note":5},
+      {"h":[3,5],"arm":"S","len":1,"face":"both","note":7},
+      {"h":[4,1],"arm":"W","len":1,"face":"S","note":3},
+      {"h":[1,1],"arm":"S","len":1,"face":"both","note":6}
+    ],
+    "par": 23,
+    "solution": "SWWNWNNNESEENNSSWWNENWW"
+  }
+]}

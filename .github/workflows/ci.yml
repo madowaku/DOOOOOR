@@ -1,0 +1,31 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      GODOT_URL: https://github.com/godotengine/godot/releases/download/4.7-stable/Godot_v4.7-stable_linux.x86_64.zip
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download Godot 4.7
+        run: |
+          curl -sSL -o godot.zip "$GODOT_URL"
+          unzip -q godot.zip
+          mv Godot_v4.7-stable_linux.x86_64 godot
+          chmod +x godot
+      - name: Import project
+        run: ./godot --headless --path . --import
+      - name: Unit tests (DoorLogic / DoorSolver)
+        run: ./godot --headless --path . res://tests/run_tests.tscn
+      - name: Validate all rooms with the state-space solver
+        run: ./godot --headless --path . res://tools/validate.tscn
+      - name: End-to-end smoke test (title, push, undo, clear, next)
+        run: ./godot --headless --path . res://tests/smoke.tscn
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validation-report
+          path: docs/validation/report.json

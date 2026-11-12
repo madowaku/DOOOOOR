@@ -1,0 +1,11 @@
+# Godot
+.godot/
+*.translation
+export_presets.cfg.bak
+build/
+# 旧 Web 版の作業ディレクトリ（別ブランチの名残）
+node_modules/
+dist/
+test-results/
+playwright-report/
+tmp/
